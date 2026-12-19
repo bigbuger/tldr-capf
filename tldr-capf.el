@@ -34,7 +34,7 @@
 
 (defcustom tldr-capf-tldr-command
   "tldr --raw"
-  "Command fo tldr.  Must return raw markdonw format."
+  "Command of tldr with args.  Must return raw markdonw format."
   :group 'tldr-capf
   :type '(string))
 
