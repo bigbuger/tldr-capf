@@ -91,7 +91,7 @@
 						   (let ((s (match-string-no-properties 1 match)))
 						     (format "${%s}"
 							     (if (string-search "|" s)
-							    (format "$$(yas-choose-value '(%s))"
+								 (format "$$(yas-choose-value '(%s))"
 								(string-join (mapcar (lambda (c) (format "\"%s\"" c))
 										     (split-string s "|"))
 									     " "))
