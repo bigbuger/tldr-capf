@@ -116,7 +116,8 @@
 (defun company-tldr ()
   "Complete shell command by tldr."
   (interactive)
-  (let ((completion-at-point-functions #'tldr-capf))
+  (let ((completion-at-point-functions #'tldr-capf)
+	(company--capf-cache nil)) ;; FIXME just clear all cache now. Or, don't use company-capf. Maybe can do it more pretty.
     (call-interactively #'company-capf)))
 
 (provide 'tldr-capf)
